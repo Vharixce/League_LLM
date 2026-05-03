@@ -1,0 +1,233 @@
+League of Legends Patch 26.9 is live sinds 28 april 2026 met als thema "It’s time to hunt demons". Hier is de volledige tekstuele samenvatting van de patch notes:
+
+---
+
+Patch 26.9 brengt grote updates voor champions, items, systemen en runes. Er zijn klassieke runes zoals Deathfire Touch en Stormraider’s Surge teruggehaald, naast nieuwe startitems en alternatieve buildopties voor champions. Voor Role Quests zijn er balansaanpassingen en verbeteringen in de beloningen, met name voor mid lane, om de scaling fantasy beter te laten passen.
+
+In de Arena zijn er nieuwe events, Augments en een nieuwe map toegevoegd. ARAM: Mayhem krijgt aanpassingen en bugfixes, en WASD komt beschikbaar in Ranked. Daarnaast zijn er demon-themed skins zoals Pandemonium Annie, Pandemonium Kindred, Demoncursed Vayne en Prestige Pandemonium Shaco, die beschikbaar zijn sinds 29 april 2026.
+
+---
+
+**Mid-Patch Updates (30 april 2026):**
+Deathfire Touch is aangepast:
+- Adaptive damage per second: 4 - 12 (schaalt met level) + 8% bonus AD + 3% AP, verhoogd met 100% na 3 seconden → 4 - 12 (schaalt met level) + 7% bonus AD + 2.5% AP, verhoogd met 75% na 3 seconden.
+
+---
+
+**Patch Highlights:**
+Nieuwe skins: Pandemonium Annie, Pandemonium Kindred, Demoncursed Vayne, Prestige Pandemonium Shaco.
+
+---
+---
+
+**Role Quests:**
+
+**Quest Progression:**
+Om Role Quests duidelijker en minder straf te maken, zijn de volgende wijzigingen doorgevoerd:
+- Strafpunten voor CS/Turrets/Plates: -50% → -75%, afnemend tot -0% op basis van Quest Progress.
+- Passieve puntverdeling: 0.333 per seconde, verhoogd naar 1.6 per seconde als je in de "quest lane" bent → 0.333/s, verhoogd naar 1.5/s als je in de "quest lane" bent.
+- Definitie van "in de quest lane": voorheen bij of voorbij de buitenste toren van de lane → nu overal in de lane, buiten je eigen base.
+- Recall straf voor passieve puntverdeling: voorheen bestond er een bias naar mid lane door kortere recalltijden → nu wordt passieve puntverdeling volledig uitgeschakeld voor 12 seconden na recallen.
+- Roaming: Na niveau 3 kun je roamingtijd sparen als je in de "quest lane" bent. Voor elke 120 seconden in lane, kun je 60 seconden roamen zonder straf op je quest progressie.
+
+**Quest Rewards:**
+- **Top Lane:**
+  - XP-toename: +12.5% van alle bronnen → +80 flat XP bij champion takedowns; +11% van alle andere bronnen.
+- **Mid Lane:**
+  - Role Quest Beloning: Empowered Recall (300s CD, verlaagd met 60s bij Takedown) → +6% Bonus AD en +6% Bonus AP.
+- **Bot Lane:**
+  - Bonus Takedown Gold: 50g → 40g.
+
+---
+---
+---
+
+**Game Systems:**
+
+**Minion Waves:**
+- Gezondheid van melee minions: 440 (+25 elke 90s; dan +35 na 5 keer) → 430 (+35 elke 90s).
+- Minion Slayer (schadebonus van minions op andere minions): +[2 Melee | 4 Ranged | 6 Siege]% van huidige HP bij hit → +[2 Melee | 3.5 Ranged | 5 Siege]% van huidige HP bij hit.
+
+---
+---
+---
+**Champions:**
+
+**Ambessa:**
+- R - Public Execution:
+  - Cast Time: 0.55 → 0.70.
+
+**Briar:**
+- Basis Statistieken:
+  - Health Growth: 100 → 95.
+
+**Ezreal:**
+- Q - Mystic Shot:
+  - AP Ratio: 15% AP → 40% AP.
+- W - Essence Flux:
+  - AP Ratio: 70-90% → 90%.
+- R - Trueshot Barrage:
+  - AP Ratio: 90% → 110%.
+  - Schade aan minions/non-epic monsters: 175/275/375 (+50% bonus AD) (+45% AP) → 150/225/300 (+100% bonus AD) (+110% AP).
+
+**Gragas:**
+- W - Drunken Rage:
+  - Damage Reduction: 10/12/14/16/18% (+4% per 100 AP) → 10/14/18/22/26 (+4% per 100 AP).
+
+**Kennen:**
+- W - Electrical Surge:
+  - Nieuw: Passieve effect wordt nu toegepast op de hele aanval als On-Hit, in plaats van alleen de eerste On-Hit trigger.
+  - Nieuw: Passieve schade kan nu kritiek slaan voor 140% (+40% van Bonus Critical Strike Damage).
+- E - Lightning Rush:
+  - Nieuw: Critical Strikes verlengen de duur van Lightning Rush’s Attack Speed buff met 1 seconde, tot een maximum van de initiële duur van 4s.
+
+**Shyvana:**
+- Basis Statistieken:
+  - Attack Speed: 0.625 → 0.638.
+  - Attack Speed Ratio: 0.69 → 0.638.
+  - Attack Damage Growth: 3 → 4.
+- Q - Emberstrike:
+  - Passief: 1% (+1.1% per 100 bonus AD) (+1.1% per 100 AP) van doelwit’s maximale gezondheid → 1% (+1.1% per 100 bonus AD).
+  - Hit Reduction: 1 seconde → 0.5 seconden.
+  - Area Physical Damage: 10/15/20/25/30 (+110% AD) (+25% AP) → 10/15/20/25/30 (+110% AD) (+30% AP).
+- W - Inferno Aegis:
+  - Cooldown: 14/13.5/13/12.5/12 → 13/12/11/10/9.
+  - Shield: 60/80/100/120/140 (+5% max health) → 75/95/115/135/155 (+12% bonus health).
+  - Schade: 80/100/120/140/160 (+40% bonus AD) (+20% AP) → 80/100/120/140/160 (+65% AP).
+  - Dragon Form Heal: 75–214.71 (gebaseerd op level) (+10% bonus AD) (+5% AP) → 60-100 + 4-8% missing health (gebaseerd op level).
+- E - Molten Burst:
+  - Cooldown: 12/11.5/11/10.5/10 → 12/11/10/9/8.
+  - Magic Damage: 80/110/140/170/200 (+35% bonus AD) (+70% AP) → 50/65/80/95/110 (+60/65/70/75/80% AP) + 5% Target Max Health.
+  - Subsequent Explosion Damage Against Same Target: 50% → 40%.
+  - Slow: 20/25/30/35/40% → 30%.
+
+**Tahm Kench:**
+- E - Thick Skin:
+  - Grey Health to HP conversion: 45-100% (Level 1-18) → 60-100% (Level 1-18).
+- R - Devour:
+  - Move Speed On Ally Devour: 40% for 3 seconds → 60% for 3 seconds.
+
+**Taliyah:**
+- Q - Threaded Volley:
+  - Base Damage: 50/67.5/85/102.5/120 → 55/72.5/90/107.5/125.
+  - Bonus Monster Damage: 23/28/33/38/43 → 20/25/30/35/40.
+
+**Teemo:**
+- E - Toxic Shot:
+  - Nieuw: Initial Damage Bonus AD Ratio: 10% Bonus AD.
+  - Nieuw: DoT Damage Bonus AD Ratio: 30% Bonus AD over 4 seconden.
+
+**Udyr:**
+- Q - Wildling Claw:
+  - Bonus Damage on First 2 Attacks: 3/4/5/6/7/8% (+4% per 100 bonus AD) of the target’s Max Health → 3/4/5/6/7/8% (+3.5% per 100 bonus AD) of the target’s Max Health.
+  - Bonus Damage On-Hit for 4 seconds: 5/13/21/29/37/45 (+25% bonus AD) → 6/12/18/24/30/36 (+20% bonus AD) (+1-2% bonus HP).
+  - Awakened Bonus Damage on First 2 Attacks: An additional 2-4% (based on level) (+3% per 100 bonus AD) of the target’s Max Health → An additional 2-4% (based on level) (+1.5% per 100 bonus AD) (+1% per 1000 bonus HP of the target’s Max Health).
+  - Awakened Chain Lightning Damage Per Bounce: 1.5-3% (based on level) (+.8% per 100 AP) → 1.5-3% (based on level) (+.6% per 100 AP).
+- W - Iron Mantle:
+  - Nieuw: Shield AD Ratio: 50% bonus AD.
+  - Nieuw: Awakened Shield AD Ratio: 100% bonus AD.
+  - Nieuw: Awakened Heal AD Ratio: 50% bonus AD.
+- E - Blazing Stampede:
+  - Nieuw: Move Speed AD Ratio: 5% move speed per 100 bonus AD.
+  - Nieuw: Awakened Move Speed AD Ratio: 10% move speed per 100 bonus AD.
+
+**Warwick:**
+- P - Eternal Hunger:
+  - On-hit Damage: 6/16/26/36/46 → 6/18.25/30.5/42.75/55.
+
+**Xin Zhao:**
+- P - Determination:
+  - Healing: 3/4/5% Max HP (+65% AP) (levels 1/6/11) → 3/4/5% Max HP (+50/65/90% AP) (levels 1/6/11).
+- W - Wind Becomes Lightning:
+  - Slow On Thrust: 50% for 1.5 seconds → 50% for 1.5 (+.5 per 100 AP) seconds.
+- E - Audacious Charge:
+  - Magic Damage: 50/75/100/125/150 (+60% AP) → 50/75/100/125/150 (+120% AP).
+  - Attack Speed Buff: 40/50/60/70/80% for 5 seconds → 38/46/54/62/70% (+1% per 5% permanent AS) (+10% per 100 AP) for 5 seconds.
+
+**Zeri:**
+- P - Living Battery:
+  - Right Click Range: 500 → 550.
+  - Execute threshold: 60/82.5/105/127.5/150 (+18% AP) → 70/92.5/115/137.5/160 (+20% AP).
+- Q - Burst Fire:
+  - Damage: 15/17/19/21/23 (+104/108/112/116/120% AD) → 21/24/27/30/33 (+102/104/106/108/110% AD).
+  - Excess AS to AD conversion: 70% → 50%.
+  - Nu geforceerd quick cast.
+- W - Ultrashock Laser:
+  - Wall Crit Multiplier: 175% → 150%.
+  - AP Ratio: 25% → 50%.
+- E - Spark Surge:
+  - Bonus Magic Damage: 17/19/21/23/25 (+10% bonus AD) (+20% AP) → 22/24/26/28/30 (+20% AP).
+  - Cooldown: 22/21/20/19/18 → 24/22.5/21/19.5/18.
+  - Cooldown Refresh: Applies on attacks and abilities vs champions → Applies on attacks vs everything.
+- R - Lightning Crash:
+  - Burst AD ratio: 100% → 60%.
+  - MS per stack: 1% → 1.5%.
+  - Stack duration: 1.5 → 2.5.
+
+**Zoe:**
+- W - Spell Thief:
+  - Damage Per Bolt: 20/30/40/50/60 (+15% AP) → 15/25/35/45/55 (+10% AP).
+  - Total Damage: 60/90/120/150/180 (+45% AP) → 45/75/105/135/165 (+30% AP).
+- E - Sleepy Trouble Bubble:
+  - Cooldown: 16/15/14/13/12 → 18/17/16/15/14.
+  - Refunds 16/19.5/23/26.5/30% of cooldown when hitting an enemy champion.
+
+---
+---
+---
+**Items:**
+
+**Axiom Arc:**
+- Flux: On takedown, refund 15% (+.15% per lethality) of your ultimate’s total cooldown → 10% (+.25% per lethality).
+
+**[NEW] Doran’s Bow:**
+- Attack Damage: 6.
+- Attack Speed: 12%.
+- Omnivamp: 1.5%.
+
+**[NEW] Doran’s Helm:**
+- Health: 100.
+- Armor: 10.
+- Magic Resist: 10.
+- Helping Hand: 5 on-hit vs minions.
+
+**Dusk And Dawn:**
+- Nieuw: Spellblade healt nu ook de gebruiker voor (10% AP) (+3% Bonus HP).
+- Health: 350 → 300.
+- Ability Power: 70 → 60.
+- Attack Speed: 25% → 20%.
+
+**Endless Hunger:**
+- Unique Passive - Famine: Grants 5 (+10% Bonus AD) Ability Haste → Grants 5 (+[13% Melee | 10% Ranged] Bonus AD) Ability Haste.
+
+**[NEW] Gluttonous Greaves:**
+- Build Path: Boots (300g) + 650g.
+- Move Speed: 45.
+- Omnivamp: 4%.
+- Unique Passive - Slay: On champion takedown, gain 1% Omnivamp permanently, stacking up to 6 times.
+- Tier 3 Immortal Path - Bonus Unique Passive - Now and Forever: While above half health, deal 5% increased damage. While below half health, receive +15% healing, shielding, and regeneration.
+
+**Hubris:**
+- Base AD: 60 → 55.
+- Passive AD per Stack: +2 → +3.
+- Bonus AD: +15 → +12.
+
+**[REMOVED] Opportunity.**
+
+**Staff of Flowing Water:**
+- Unique Passive - Rapids: Healing or Shielding other ally champions grants both you and them +45 Ability Power for 6s → +40 Ability Power and +15 Ability Haste for 6s.
+- Ability Haste: 15 → 10.
+
+**[REWORKED] Statikk Shiv:**
+- Build Path: Scout’s Slingshot (600g) + Pickaxe (875g) + Aether Wisp (800g) + 625g.
+- Attack Damage: 40.
+- Ability Power: 45.
+- Attack Speed: 30%.
+- Move Speed: 4%.
+- Unique Passive - Electrospark: Your Energized trigger fires a chain of lightning, dealing 60 (increased to 90 for minions and monsters) bonus magic damage to up to (4 - 8, scaling with level) targets. Applies on-hit effects to secondary bounce targets.
+- Unique Passive - Electroshock: Basic attacks grant an additional +9 Energize stacks.
+
+**[REMOVED] Trailblazer.**
+
+**[REWORKED] Voltaic Cyclosword:**
+- Nieuw ontwerp om de strikte auto-attack gate te openen voor melee champions.

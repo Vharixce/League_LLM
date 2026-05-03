@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>League of Legends Assistent</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="chat-container">
+    <div class="header">
+        <h2>Hextech Assistent</h2>
+    </div>
+    
+    <div id="conversation" class="conversation"></div>
+
+    <form id="chat-form" class="chat-form">
+        <input id="field" type="text" placeholder="Stel je vraag, Summoner…" required autocomplete="off" />
+        <button type="submit">Cast</button>
+    </form>
+    
+    <!-- Het nieuwe apart tekst veldje voor tokens -->
+    <div id="token-counter" class="token-counter">
+        <div class="stat">Resterende Mana (Tokens): <span id="token-value">50000</span></div>
+        <div class="stat">Cooldown: <span id="cooldown-value">Klaar</span></div>
+    </div>
+</div>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>

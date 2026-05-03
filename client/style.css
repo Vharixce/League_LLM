@@ -1,0 +1,255 @@
+/* General page styles - Dark, moody LoL vibe */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at center, #0a1428 0%, #010a13 100%);
+    color: #f0e6d2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Chat container styles - Bigger and Hextech themed */
+.chat-container {
+    width: 800px;
+    max-width: 95%;
+    height: 80vh;
+    padding: 20px;
+    background-color: rgba(1, 10, 19, 0.85);
+    border: 2px solid #c89b3c; /* Hextech Gold */
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(200, 155, 60, 0.2), inset 0 0 15px #000;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    border-bottom: 1px solid #c8aa6e;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    color: #c89b3c;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Conversation window styles */
+.conversation {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    padding-right: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Custom Scrollbar */
+.conversation::-webkit-scrollbar {
+    width: 8px;
+}
+.conversation::-webkit-scrollbar-track {
+    background: #010a13; 
+    border-left: 1px solid #1e2328;
+}
+.conversation::-webkit-scrollbar-thumb {
+    background: #c89b3c; 
+    border-radius: 4px;
+}
+
+/* Styling each message */
+.conversation p {
+    padding: 12px 16px;
+    margin: 8px 0;
+    border-radius: 4px;
+    max-width: 80%;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.conversation .human {
+    background-color: #1e2328;
+    color: #f0e6d2;
+    align-self: flex-end;
+    text-align: left;
+    border-right: 3px solid #c8aa6e;
+}
+
+.conversation .bot {
+    background-color: #091428;
+    color: #cdbe91;
+    align-self: flex-start;
+    text-align: left;
+    border-left: 3px solid #0ac8b9; /* Magic Hextech Blue */
+}
+
+/* Chat input form */
+.chat-form {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.chat-form input {
+    flex-grow: 1;
+    padding: 15px;
+    background-color: #010a13;
+    border: 1px solid #3c3c41;
+    color: #f0e6d2;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.chat-form input:focus {
+    border-color: #c89b3c;
+}
+
+.chat-form button {
+    padding: 15px 30px;
+    background: linear-gradient(to bottom, #1e2328, #0a1428);
+    color: #c8aa6e;
+    border: 1px solid #c89b3c;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.2s ease;
+}
+
+.chat-form button:hover {
+    background: linear-gradient(to bottom, #2a3137, #132545);
+    color: #f0e6d2;
+    box-shadow: 0 0 10px rgba(200, 155, 60, 0.4);
+}
+
+/* Token Counter Box */
+.token-counter {
+    text-align: right;
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #1e2328;
+}
+
+.token-counter span {
+    color: #0ac8b9;
+    font-weight: bold;
+}
+
+
+/* Bold text styling */
+.conversation p strong {
+    color: #c89b3c; /* Goud voor dikgedrukte tekst */
+    font-weight: 800;
+}
+
+/* Disabled state voor de input en button */
+.chat-form input:disabled {
+    background-color: #1e2328;
+    color: #555;
+    cursor: not-allowed;
+}
+
+.chat-form button:disabled {
+    background: #1e2328;
+    color: #555;
+    border-color: #555;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Token & Cooldown counter */
+.token-counter {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #1e2328;
+}
+
+.token-counter span {
+    color: #0ac8b9;
+    font-weight: bold;
+}
+
+/* Container voor bericht + de kleine cost tag */
+.message-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin: 8px 0;
+    max-width: 85%;
+}
+
+.message-wrapper.human {
+    align-self: flex-end;
+}
+
+.message-wrapper.bot {
+    align-self: flex-start;
+}
+
+/* De kleine cost-tag onder het bericht */
+.token-cost-tag {
+    font-size: 10px;
+    color: #555;
+    margin-top: -4px; /* Iets dichter op het bericht */
+    margin-left: 5px;
+    font-style: italic;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.message-wrapper.human .token-cost-tag {
+    text-align: right;
+    margin-right: 5px;
+}
+
+/* Pas bestaande p styles aan: verwijder de margin zodat de wrapper de spacing regelt */
+.conversation p {
+    padding: 12px 16px;
+    margin: 0; /* Veranderd van 8px naar 0 */
+    border-radius: 4px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+/* Container voor alle info onder een bot bericht */
+.bot-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 4px;
+    margin-left: 5px;
+}
+
+/* De tool-tag styling */
+.tool-tag {
+    font-size: 10px;
+    color: #0ac8b9; /* Hextech Blauw */
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.token-cost-tag {
+    font-size: 10px;
+    color: #555;
+    font-style: italic;
+}
+
+
+.bot-info-container { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; margin-left: 5px; }
+.tool-tag { font-size: 10px; color: #0ac8b9; font-style: italic; text-transform: uppercase; letter-spacing: 0.5px; }
+.token-cost-tag { font-size: 10px; color: #555; font-style: italic; }
+.message-wrapper { display: flex; flex-direction: column; margin: 8px 0; max-width: 85%; }
+.message-wrapper.human { align-self: flex-end; }
+.message-wrapper.bot { align-self: flex-start; }
